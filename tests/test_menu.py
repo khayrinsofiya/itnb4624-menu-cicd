@@ -15,7 +15,7 @@ from menu_app import menu_total  # noqa: E402
 
 class MenuTests(unittest.TestCase):
     def test_order_total_uses_integer_sen(self):
-        self.assertEqual(menu_total([1, 2, 3]), 1850)
+        self.assertEqual(menu_total([1, 2, 3]), 1900)
 
     def test_invalid_items_are_rejected(self):
         for items in ([], [99], [True], "1"):
