@@ -9,16 +9,6 @@
 
 The installed Python interpreter is the sole prerequisite: a script cannot install its own interpreter before it starts. No `apt` or `pip` operation is needed, so deployment works without elevated privileges.
 
-## Start from the downloaded ZIP
-
-Extract `ITNB4624_Coursework_Package.zip`, open a terminal, and enter its `itnb4624-menu-devops` folder. On Linux or macOS, for example:
-
-```bash
-unzip ~/Downloads/ITNB4624_Coursework_Package.zip -d ~/itnb4624-work
-cd ~/itnb4624-work/itnb4624-menu-devops
-```
-
-The bilingual PDF has separate installation and extraction instructions for Windows with WSL, macOS and Ubuntu. Native Windows PowerShell also works with this version of `deploy.py`. You can run the app before creating a GitHub repository.
 
 ## Run locally
 
